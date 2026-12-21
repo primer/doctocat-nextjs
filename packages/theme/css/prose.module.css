@@ -52,6 +52,10 @@
 /* 4. Headings                                                */
 /* ---------------------------------------------------------- */
 
+.Prose :is(h1, h2, h3, h4, h5, h6):not(:global(.custom-component) :is(h1, h2, h3, h4, h5, h6)) {
+  overflow-wrap: break-word;
+}
+
 .Prose h1:not(:global(.custom-component) h1) {
   font-weight: var(--brand-heading-weight-900);
   font-size: var(--base-size-32);
@@ -190,6 +194,7 @@
 .Prose :is(h1, h2, h3, h4, h5, h6) code:not(:global(.custom-component) code) {
   font-size: inherit;
   display: inline-block;
+  max-width: 100%;
   margin-block: var(--base-size-4);
 }
 
