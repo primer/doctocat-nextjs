@@ -59,7 +59,7 @@ export function TableOfContents({headings}: TableOfContentsProps) {
   if (!depth2Headings.length) return null
 
   return (
-    <aside className={clsx(styles.wrapper, 'exclude-from-prose', 'custom-component')}>
+    <div className={clsx(styles.wrapper, 'exclude-from-prose', 'custom-component')}>
       <Text as="p" size="100" variant="muted" weight="normal" className={styles.heading}>
         On this page
       </Text>
@@ -75,6 +75,6 @@ export function TableOfContents({headings}: TableOfContentsProps) {
           </NavList.Item>
         ))}
       </NavList>
-    </aside>
+    </div>
   )
 }
