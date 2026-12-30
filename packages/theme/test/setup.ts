@@ -42,11 +42,9 @@ global.ResizeObserver = vi.fn().mockImplementation(() => ({
 }))
 
 // Mock IntersectionObserver
-global.IntersectionObserver = vi.fn().mockImplementation(() => ({
-  observe: vi.fn(),
-  unobserve: vi.fn(),
-  disconnect: vi.fn(),
-}))
+global.IntersectionObserver = vi.fn().mockImplementation(function () {
+  return {observe: vi.fn(), unobserve: vi.fn(), disconnect: vi.fn()}
+})
 
 // Mock window.matchMedia
 if (typeof window !== 'undefined') {

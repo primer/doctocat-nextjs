@@ -5,6 +5,7 @@ export default defineConfig({
   plugins: [react()],
   test: {
     globals: true,
+    server: {deps: {inline: ['@primer/react']}},
     environment: 'jsdom',
     setupFiles: ['./test/setup.ts'],
     css: true,
